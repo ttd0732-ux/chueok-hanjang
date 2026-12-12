@@ -4,245 +4,362 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>추억 한 장 — 사진 콜라주 스튜디오</title>
-<meta name="description" content="사진 여러 장을 한 장의 콜라주로 모아 드립니다. 구도 13가지, 절기 테마, 제목·말씀 구절 넣기. 사진은 기기 안에서만 처리됩니다.">
-<meta name="theme-color" content="#0f1014">
+<meta name="description" content="사진 여러 장을 한 장의 콜라주로 모아 드립니다. 구도 30가지, 절기 테마, 제목·말씀 구절 넣기. 사진은 기기 안에서만 처리됩니다.">
+<meta name="theme-color" content="#16110C">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="추억 한 장">
 <meta property="og:type" content="website">
 <meta property="og:title" content="추억 한 장 — 사진 콜라주 스튜디오">
-<meta property="og:description" content="수백 장의 순간을 한 장으로. 사진 최대 500장, 구도 13가지, 절기 테마와 말씀 구절까지. 사진은 기기 안에서만 처리됩니다.">
+<meta property="og:description" content="수백 장의 순간을 한 장으로. 사진 최대 500장, 구도 30가지, 절기 테마와 말씀 구절까지. 사진은 기기 안에서만 처리됩니다.">
 <meta property="og:url" content="https://chueok-hanjang.vercel.app/">
 <meta property="og:image" content="https://chueok-hanjang.vercel.app/og-image.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:locale" content="ko_KR">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%2306b6d4'/%3E%3Cstop offset='.52' stop-color='%238b5cf6'/%3E%3Cstop offset='1' stop-color='%23ec4899'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='15' fill='%2312131a'/%3E%3Crect x='9' y='9' width='46' height='46' rx='8' fill='none' stroke='url(%23g)' stroke-width='3'/%3E%3Ccircle cx='24' cy='24' r='5' fill='url(%23g)'/%3E%3Cpath d='M13 48 L28 32 L38 42 L45 35 L51 48 Z' fill='%23e8eaf2'/%3E%3C/svg%3E">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231A140E'/%3E%3Crect x='10' y='10' width='44' height='44' rx='6' fill='none' stroke='%23D8C09A' stroke-width='2.5'/%3E%3Ccircle cx='25' cy='25' r='4.5' fill='%23D8C09A'/%3E%3Cpath d='M14 47 L28 33 L37 41 L44 35 L50 47 Z' fill='%23F4EDE0'/%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700;900&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <style>
 :root{
   color-scheme:dark;
-  --bg:#0f1014; --panel:#171922; --panel2:#1d2030; --field:#10121a;
-  --line:rgba(255,255,255,.09); --text:#f4f5f8; --muted:#9aa0b0;
-  --violet:#8b5cf6; --pink:#ec4899; --cyan:#06b6d4;
-  --grad:linear-gradient(120deg,#06b6d4 0%,#8b5cf6 52%,#ec4899 100%);
-  --shadow:0 16px 40px rgba(0,0,0,.42), 0 3px 10px rgba(0,0,0,.30);
+  --bg:#16110C; --bg2:#1A140E;
+  --panel:#211A14; --panel2:#26201A; --field:#1B150F;
+  --line:rgba(216,192,154,.16); --line-soft:rgba(216,192,154,.10);
+  --text:#F4EDE0; --muted:#B3A48E; --faint:#8A7A62;
+  --gold:#D8C09A; --sand:#E4D5B8; --ink:#241B10;
+  --shadow:0 18px 44px rgba(0,0,0,.38);
 }
 *{box-sizing:border-box; -webkit-tap-highlight-color:transparent}
 html{scroll-behavior:smooth}
 body{
   margin:0; color:var(--text);
-  font-family:"Pretendard Variable",Pretendard,"Noto Sans KR",-apple-system,"Malgun Gothic",sans-serif;
-  background:
-    radial-gradient(920px 500px at 12% -140px, rgba(139,92,246,.24), transparent 62%),
-    radial-gradient(820px 440px at 90% -120px, rgba(236,72,153,.17), transparent 62%),
-    radial-gradient(760px 520px at 50% 118%, rgba(6,182,212,.10), transparent 62%),
-    var(--bg);
+  font-family:"Pretendard Variable",Pretendard,-apple-system,"Malgun Gothic",sans-serif;
+  font-weight:400; line-height:1.6;
+  background:linear-gradient(180deg,var(--bg2) 0%,var(--bg) 340px);
   min-height:100vh;
 }
-header{
-  text-align:center; padding:42px 18px 30px;
-  border-bottom:1px solid rgba(255,255,255,.07);
+.serif{font-family:"Noto Serif KR",serif}
+
+/* 상단 얇은 바 */
+.topbar-wrap{border-bottom:1px solid var(--line-soft)}
+.topbar{
+  max-width:1180px;margin:0 auto;padding:15px 22px;
+  display:flex;align-items:center;justify-content:space-between;gap:14px;
 }
-header .logo{display:flex;justify-content:center;margin-bottom:14px}
-header .logo svg{width:56px;height:56px;filter:drop-shadow(0 8px 20px rgba(139,92,246,.45))}
-header .kicker{letter-spacing:.42em; font-size:11px; color:#67e8f9; font-weight:700; text-indent:.42em}
-header h1{
-  font-weight:800; margin:10px 0 6px;
-  font-size:clamp(40px,8vw,60px); letter-spacing:-.02em; line-height:1.12;
-  color:#fff;
-  background:var(--grad);
-  -webkit-background-clip:text; background-clip:text;
-  -webkit-text-fill-color:transparent;
+.brand{display:flex;align-items:center;gap:11px}
+.brand svg{width:30px;height:30px;flex:0 0 auto}
+.brand .bname{font-family:"Noto Serif KR",serif;font-size:17px;font-weight:700;letter-spacing:.02em}
+.brand .bsub{font-size:9.5px;letter-spacing:.34em;color:var(--muted);margin-top:1px}
+.topbar .church{font-size:12px;letter-spacing:.22em;color:var(--muted);white-space:nowrap}
+
+/* 히어로 */
+.hero{
+  position:relative;overflow:hidden;
+  border-bottom:1px solid var(--line-soft);
+  background:
+    radial-gradient(880px 460px at 88% -12%, rgba(216,192,154,.10), transparent 62%),
+    radial-gradient(700px 420px at -8% 108%, rgba(216,192,154,.06), transparent 60%);
 }
-header .sub{font-size:14.5px; color:#a7adc0; letter-spacing:.18em; font-weight:600}
-header .rule{
-  width:76px;height:4px;border-radius:999px;background:var(--grad);
-  margin:20px auto 0;box-shadow:0 4px 16px rgba(139,92,246,.55);
+.hero-mark{
+  position:absolute;right:-.06em;top:-.22em;z-index:0;
+  font-family:"Noto Serif KR",serif;font-weight:700;line-height:1;
+  font-size:clamp(200px,32vw,400px);letter-spacing:-.04em;
+  color:rgba(244,237,224,.035);
+  -webkit-text-stroke:1px rgba(216,192,154,.13);
+  pointer-events:none;user-select:none;white-space:nowrap;
 }
-.wrap{max-width:1180px;margin:0 auto;padding:22px 14px 46px}
-.card{
-  background:var(--panel); border:1px solid var(--line); border-radius:20px;
-  box-shadow:var(--shadow); padding:22px; margin-bottom:18px;
+.hero-inner{
+  position:relative;z-index:1;max-width:1180px;margin:0 auto;
+  padding:66px 22px 76px;
+  display:grid;grid-template-columns:minmax(0,1.04fr) minmax(0,.96fr);
+  gap:36px;align-items:center;
 }
-.step-head{display:flex;align-items:center;gap:12px;margin-bottom:16px}
-.step-num{
-  flex:0 0 auto;width:36px;height:36px;border-radius:50%;
-  background:var(--grad);color:#fff;display:flex;align-items:center;justify-content:center;
-  font-weight:800;font-size:17px;box-shadow:0 6px 18px rgba(139,92,246,.45);
+.kicker{font-size:11px;letter-spacing:.42em;color:var(--gold);font-weight:600}
+.hero h1{
+  font-family:"Noto Serif KR",serif;font-weight:500;
+  font-size:clamp(38px,5.6vw,62px);line-height:1.28;letter-spacing:-.01em;
+  margin:20px 0 0;color:var(--text);
 }
-.step-head h2{font-size:21px;font-weight:800;letter-spacing:-.01em;margin:0;color:#fff}
-.step-head .hint{margin-left:auto;font-size:12.5px;color:var(--muted);text-align:right}
+.hero h1 .thin{color:var(--gold)}
+.hero-sub{
+  margin:24px 0 0;max-width:30em;
+  font-size:15.5px;line-height:1.75;color:var(--muted);font-weight:300;
+}
+.hero-btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+.hero-meta{margin-top:26px;font-size:12px;letter-spacing:.18em;color:var(--faint)}
+.hero-tiles{position:relative;height:430px}
+.tile{
+  position:absolute;background:#F3EEE1;border-radius:3px;
+  padding:10px 10px 8px;margin:0;
+  box-shadow:0 26px 54px rgba(0,0,0,.5);
+}
+.tile .scene{width:158px;height:158px;border-radius:2px}
+.tile figcaption{
+  font-family:"Noto Serif KR",serif;font-size:12.5px;color:#5A4A36;
+  text-align:center;padding:9px 0 5px;letter-spacing:.08em;
+}
+.tile.t1{left:2%;top:26px;transform:rotate(-6deg);z-index:2}
+.tile.t2{left:34%;top:0;transform:rotate(3deg);z-index:3}
+.tile.t3{right:0;top:64px;transform:rotate(7deg);z-index:1}
+.tile.t4{left:20%;bottom:0;transform:rotate(-3deg);z-index:4}
+.tile.t5{right:8%;bottom:22px;transform:rotate(5deg);z-index:2}
+.scene-dawn{background:
+  radial-gradient(circle at 68% 30%, #FFE9B8 0 11%, rgba(255,233,184,0) 13%),
+  linear-gradient(165deg, transparent 58%, #6B4A3F 59%),
+  linear-gradient(196deg, transparent 65%, #453126 66%),
+  linear-gradient(180deg,#F2C894 0%,#E09A7A 52%,#9A6350 100%)}
+.scene-sea{background:
+  radial-gradient(circle at 30% 24%, #FFF6D8 0 10%, rgba(255,246,216,0) 12%),
+  linear-gradient(180deg,#C4E2E2 0%,#82B8C2 46%,#3E7C8C 47%,#2A5568 100%)}
+.scene-field{background:
+  radial-gradient(circle at 76% 22%, #FFF1C2 0 12%, rgba(255,241,194,0) 14%),
+  linear-gradient(180deg,#F6D9A0 0%,#E8B96F 44%,#B98A3E 45%,#7A5A28 100%)}
+.scene-night{background:
+  radial-gradient(circle at 72% 26%, #F4EDE0 0 9%, rgba(244,237,224,0) 11%),
+  linear-gradient(170deg, transparent 56%, #2A2438 57%),
+  linear-gradient(200deg, transparent 66%, #17131F 67%),
+  linear-gradient(180deg,#2E2A4A 0%,#4A3A5E 55%,#241C30 100%)}
+.scene-rose{background:
+  radial-gradient(circle at 34% 30%, #FFE3D0 0 11%, rgba(255,227,208,0) 13%),
+  linear-gradient(160deg, transparent 60%, #7A4A56 61%),
+  linear-gradient(198deg, transparent 68%, #4E2E3A 69%),
+  linear-gradient(180deg,#F0B8A8 0%,#D98A94 54%,#8C5566 100%)}
+
+/* 버튼 */
 .btn{
-  appearance:none;border:1.5px solid rgba(255,255,255,.15);background:#1c1f2b;color:#eef0f6;
-  font:inherit;font-weight:700;font-size:15px;padding:12px 22px;border-radius:999px;cursor:pointer;
-  transition:transform .08s ease, filter .15s ease, background .15s ease;
+  appearance:none;border:1px solid rgba(216,192,154,.38);background:transparent;color:var(--text);
+  font:inherit;font-weight:600;font-size:15px;padding:13px 27px;border-radius:999px;cursor:pointer;
+  transition:filter .15s ease, background .15s ease, transform .08s ease;
 }
-.btn:hover{filter:brightness(1.12)}
-.btn:active{transform:scale(.97)}
-.btn-primary{
-  background:var(--grad);border-color:transparent;color:#fff;
-  box-shadow:0 8px 24px rgba(139,92,246,.38);
-}
-.btn-gold{
-  background:var(--grad);border-color:transparent;color:#fff;
-  box-shadow:0 10px 28px rgba(236,72,153,.34);
-}
-.btn-ghost{background:transparent;border-color:rgba(255,255,255,.12);color:var(--muted);font-weight:600}
+.btn:hover{filter:brightness(1.1)}
+.btn:active{transform:scale(.98)}
+.btn-primary,.btn-gold{background:var(--sand);border-color:var(--sand);color:var(--ink);font-weight:700}
+.btn-outline{background:transparent}
+.btn-ghost{border-color:transparent;color:var(--muted);font-weight:500}
 .btn:disabled{opacity:.45;cursor:not-allowed}
-.dropzone{
-  border:2px dashed rgba(139,92,246,.48);border-radius:18px;background:rgba(139,92,246,.06);
-  padding:28px 16px;text-align:center;transition:background .15s ease,border-color .15s ease;
+
+/* 본문 */
+.wrap{max-width:1180px;margin:0 auto;padding:30px 14px 52px}
+.card{
+  background:var(--panel);border:1px solid var(--line-soft);border-radius:18px;
+  box-shadow:var(--shadow);padding:26px;margin-bottom:20px;
 }
-.dropzone.drag{background:rgba(139,92,246,.16);border-color:#a78bfa}
-.dropzone p{margin:0 0 16px;color:#c3c8d8;font-size:14.5px;line-height:1.6}
+.step-head{display:flex;align-items:center;gap:13px;margin-bottom:18px}
+.step-num{
+  flex:0 0 auto;width:34px;height:34px;border-radius:50%;
+  border:1px solid rgba(216,192,154,.45);color:var(--gold);
+  display:flex;align-items:center;justify-content:center;
+  font-family:"Noto Serif KR",serif;font-size:15px;font-weight:700;
+}
+.step-head h2{font-size:20px;font-weight:800;letter-spacing:-.01em;margin:0}
+.step-head .hint{margin-left:auto;font-size:12.5px;color:var(--muted);text-align:right}
+.dropzone{
+  border:1.5px dashed rgba(216,192,154,.38);border-radius:16px;
+  background:rgba(216,192,154,.04);
+  padding:34px 16px;text-align:center;transition:background .15s ease,border-color .15s ease;
+}
+.dropzone.drag{background:rgba(216,192,154,.12);border-color:var(--gold)}
+.dropzone p{margin:0 0 18px;color:var(--muted);font-size:14.5px;line-height:1.7;font-weight:300}
 .dropzone .row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
-.privacy{margin-top:12px;font-size:12.5px;color:var(--muted);text-align:center}
-.photo-bar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:16px}
-.photo-count{font-weight:800;color:#fff;font-size:16px}
+.privacy{margin-top:14px;font-size:12.5px;color:var(--faint);text-align:center;letter-spacing:.02em}
+.photo-bar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:18px}
+.photo-count{font-weight:700;font-size:15.5px}
+.photo-count b{color:var(--gold);font-weight:800}
 .photo-bar .spacer{flex:1}
-.photo-bar .btn{padding:8px 16px;font-size:13.5px}
-.thumbs{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px;max-height:264px;overflow-y:auto;padding:4px 2px}
+.photo-bar .btn{padding:9px 18px;font-size:13.5px}
+.thumbs{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;max-height:264px;overflow-y:auto;padding:5px 2px}
 .thumbs::-webkit-scrollbar{width:8px}
-.thumbs::-webkit-scrollbar-thumb{background:rgba(255,255,255,.16);border-radius:999px}
-.thumb{position:relative;width:64px;height:64px;border-radius:12px;overflow:visible;cursor:pointer;flex:0 0 auto}
-.thumb canvas{width:64px;height:64px;border-radius:12px;display:block;object-fit:cover}
-.thumb.hero canvas{outline:3px solid #e04fd8;outline-offset:1px}
+.thumbs::-webkit-scrollbar-thumb{background:rgba(216,192,154,.25);border-radius:999px}
+.thumb{position:relative;width:64px;height:64px;border-radius:10px;cursor:pointer;flex:0 0 auto}
+.thumb canvas{width:64px;height:64px;border-radius:10px;display:block}
+.thumb.hero canvas{outline:2px solid var(--gold);outline-offset:2px}
 .thumb .del{
   position:absolute;top:-7px;right:-7px;width:22px;height:22px;border-radius:50%;
-  border:none;background:#e11d48;color:#fff;font-size:13px;line-height:1;cursor:pointer;
+  border:1px solid rgba(216,192,154,.45);background:#3A2C1C;color:var(--text);
+  font-size:13px;line-height:1;cursor:pointer;
   display:flex;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(0,0,0,.45);z-index:2;
 }
 .thumb .tag{
-  position:absolute;left:3px;bottom:3px;background:var(--grad);color:#fff;
+  position:absolute;left:3px;bottom:3px;background:var(--sand);color:var(--ink);
   font-size:10px;font-weight:800;padding:1px 7px;border-radius:999px;z-index:2;
 }
-.thumb-note{font-size:12.5px;color:var(--muted);margin-top:8px}
-.cols{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(330px,.88fr);gap:18px;align-items:start}
-.preview-card{position:sticky;top:14px;text-align:center}
-.preview-card canvas{
-  display:block;margin:0 auto;max-width:100%;border-radius:14px;
-  border:1px solid rgba(255,255,255,.08);
-  box-shadow:0 20px 48px rgba(0,0,0,.58);background:#0a0b0f;
+.thumb-note{font-size:12.5px;color:var(--faint);margin-top:10px}
+
+/* 편집 영역: 미리보기 2/3 + 설정 1/3 */
+.cols{display:grid;grid-template-columns:minmax(0,2fr) minmax(330px,1fr);gap:20px;align-items:start}
+.preview-card{position:sticky;top:16px;text-align:center}
+.preview-frame{
+  background:#100C08;border:1px solid var(--line-soft);border-radius:16px;padding:16px;
 }
-.preview-cap{margin-top:12px;font-size:12.5px;color:var(--muted)}
+.preview-frame canvas{
+  display:block;margin:0 auto;max-width:100%;border-radius:3px;
+  box-shadow:0 22px 50px rgba(0,0,0,.55);background:#F3EEE1;
+}
+.preview-cap{margin-top:14px;font-size:12px;letter-spacing:.14em;color:var(--faint)}
 .group-label{
-  display:flex;align-items:center;gap:9px;
-  font-weight:800;color:#fff;font-size:15px;margin:22px 0 12px;
+  display:flex;align-items:center;gap:10px;
+  font-size:11.5px;font-weight:700;letter-spacing:.24em;color:var(--muted);
+  margin:26px 0 13px;
 }
-.group-label::before{
-  content:"";width:4px;height:16px;border-radius:2px;background:var(--grad);flex:0 0 auto;
-}
+.group-label::before{content:"";width:16px;height:1px;background:var(--gold);flex:0 0 auto}
 .group-label:first-of-type{margin-top:2px}
-.layout-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(82px,1fr));gap:8px}
-.layout-btn{
-  appearance:none;border:1.5px solid var(--line);background:var(--panel2);border-radius:15px;
-  padding:10px 4px 8px;cursor:pointer;font:inherit;display:flex;flex-direction:column;align-items:center;gap:6px;
-  transition:border-color .12s ease, background .12s ease, transform .08s ease;
+
+/* 구도 분류 칩 */
+.cat-chips{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:13px}
+.cat-chip{
+  appearance:none;border:1px solid var(--line);background:transparent;color:var(--muted);
+  font:inherit;font-size:13px;font-weight:600;padding:8px 16px;border-radius:999px;cursor:pointer;
+  transition:background .13s ease,color .13s ease,border-color .13s ease;
 }
-.layout-btn:hover{border-color:rgba(255,255,255,.22)}
+.cat-chip:hover{color:var(--text);border-color:rgba(216,192,154,.45)}
+.cat-chip.sel{background:var(--sand);border-color:var(--sand);color:var(--ink);font-weight:700}
+
+.layout-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(84px,1fr));gap:8px}
+.layout-btn{
+  appearance:none;border:1px solid var(--line-soft);background:var(--panel2);border-radius:14px;
+  padding:11px 4px 9px;cursor:pointer;font:inherit;
+  display:flex;flex-direction:column;align-items:center;gap:7px;
+  transition:border-color .12s ease,background .12s ease,transform .08s ease;
+}
+.layout-btn:hover{border-color:rgba(216,192,154,.45)}
 .layout-btn:active{transform:scale(.97)}
 .layout-btn canvas{width:56px;height:40px;display:block}
-.layout-btn span{font-size:12.5px;font-weight:700;color:#dfe3ee}
-.layout-btn.sel{
-  border:1.5px solid transparent;
-  background:linear-gradient(var(--panel2),var(--panel2)) padding-box, var(--grad) border-box;
-  box-shadow:0 6px 20px rgba(139,92,246,.22);
-}
-.layout-btn.sel span{color:#fff}
-.theme-row{display:flex;flex-wrap:wrap;gap:12px}
+.layout-btn span{font-size:12px;font-weight:600;color:#D8CBB2;line-height:1.25;text-align:center}
+.layout-btn.sel{background:var(--sand);border-color:var(--sand)}
+.layout-btn.sel span{color:var(--ink);font-weight:700}
+.layout-btn.hide{display:none}
+
+/* 테마 원형 스와치 */
+.theme-row{display:flex;flex-wrap:wrap;gap:14px 12px}
 .theme-btn{appearance:none;border:none;background:none;cursor:pointer;font:inherit;
-  display:flex;flex-direction:column;align-items:center;gap:6px;padding:2px}
+  display:flex;flex-direction:column;align-items:center;gap:7px;padding:2px}
 .theme-btn .chip{
-  width:46px;height:46px;border-radius:50%;border:1px solid rgba(255,255,255,.20);
-  box-shadow:inset 0 0 0 2px rgba(255,255,255,.14), 0 4px 12px rgba(0,0,0,.45);
+  width:52px;height:52px;border-radius:50%;border:1px solid rgba(216,192,154,.30);
+  box-shadow:inset 0 0 0 2px rgba(244,237,224,.08),0 5px 14px rgba(0,0,0,.4);
 }
-.theme-btn span{font-size:12px;font-weight:700;color:#c9cedd}
-.theme-btn.sel .chip{outline:3px solid #e04fd8;outline-offset:2px}
-.theme-btn.sel span{color:#fff}
-.slider-row{display:flex;align-items:center;gap:12px;margin:12px 0}
-.slider-row label{flex:0 0 86px;font-size:14px;font-weight:700;color:#dfe3ee}
+.theme-btn span{font-size:12px;font-weight:600;color:var(--muted)}
+.theme-btn.sel .chip{outline:2px solid var(--gold);outline-offset:3px}
+.theme-btn.sel span{color:var(--text)}
+
+/* 슬라이더 */
+.slider-row{display:flex;align-items:center;gap:13px;margin:14px 0}
+.slider-row label{flex:0 0 88px;font-size:13.5px;font-weight:600;color:#D8CBB2}
 .slider-row input[type=range]{
-  flex:1;-webkit-appearance:none;appearance:none;height:6px;border-radius:999px;
-  background:rgba(255,255,255,.15);outline:none;cursor:pointer;accent-color:var(--violet);
+  flex:1;-webkit-appearance:none;appearance:none;height:3px;border-radius:999px;
+  background:rgba(216,192,154,.18);outline:none;cursor:pointer;
 }
 .slider-row input[type=range]::-webkit-slider-thumb{
-  -webkit-appearance:none;appearance:none;width:22px;height:22px;border-radius:50%;
-  background:#fff;border:none;cursor:pointer;
-  box-shadow:0 2px 8px rgba(0,0,0,.5), 0 0 0 3px rgba(139,92,246,.5);
+  -webkit-appearance:none;appearance:none;width:18px;height:18px;border-radius:50%;
+  background:var(--gold);border:2px solid #16110C;cursor:pointer;
+  box-shadow:0 2px 8px rgba(0,0,0,.5);
 }
-.slider-row input[type=range]::-moz-range-track{
-  height:6px;border-radius:999px;background:rgba(255,255,255,.15);
-}
+.slider-row input[type=range]::-moz-range-track{height:3px;border-radius:999px;background:rgba(216,192,154,.18)}
+.slider-row input[type=range]::-moz-range-progress{height:3px;border-radius:999px;background:var(--gold)}
 .slider-row input[type=range]::-moz-range-thumb{
-  width:22px;height:22px;border-radius:50%;background:#fff;border:none;cursor:pointer;
-  box-shadow:0 2px 8px rgba(0,0,0,.5), 0 0 0 3px rgba(139,92,246,.5);
+  width:15px;height:15px;border-radius:50%;background:var(--gold);
+  border:2px solid #16110C;cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.5);
 }
-.slider-row .val{flex:0 0 40px;text-align:right;font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
-.field{margin:12px 0}
-.field label{display:block;font-size:13.5px;font-weight:700;color:#c9cedd;margin-bottom:6px}
+.slider-row .val{flex:0 0 42px;text-align:right;font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums}
+
+/* 입력칸 */
+.field{margin:13px 0}
+.field label{display:block;font-size:12.5px;font-weight:600;letter-spacing:.08em;color:var(--muted);margin-bottom:7px}
 .field input[type=text]{
-  width:100%;font:inherit;font-size:15.5px;padding:13px 15px;border:1.5px solid rgba(255,255,255,.12);
-  border-radius:14px;background:var(--field);color:#fff;
+  width:100%;font:inherit;font-size:15.5px;padding:13px 15px;
+  border:1px solid var(--line);border-radius:12px;background:var(--field);color:var(--text);
 }
-.field input[type=text]::placeholder{color:#5f6579}
+.field input[type=text]::placeholder{color:#7A6C55}
 .field input[type=text]:focus{
-  outline:none;border-color:var(--violet);
-  box-shadow:0 0 0 3px rgba(139,92,246,.32);
+  outline:none;border-color:var(--gold);
+  box-shadow:0 0 0 3px rgba(216,192,154,.16);
 }
 .seg{
-  display:flex;border:1.5px solid rgba(255,255,255,.10);border-radius:999px;
-  overflow:hidden;background:var(--field);padding:3px;gap:3px;
+  display:flex;border:1px solid var(--line);border-radius:999px;
+  background:var(--field);padding:3px;gap:3px;
 }
 .seg button{
-  flex:1;appearance:none;border:none;background:none;font:inherit;font-weight:700;font-size:14px;
+  flex:1;appearance:none;border:none;background:none;font:inherit;font-weight:600;font-size:14px;
   padding:10px 6px;cursor:pointer;color:var(--muted);border-radius:999px;
   transition:background .15s ease,color .15s ease;
 }
-.seg button.sel{background:var(--grad);color:#fff;box-shadow:0 4px 14px rgba(139,92,246,.4)}
+.seg button.sel{background:var(--sand);color:var(--ink);font-weight:700}
+
+/* 저장 크기 */
 .size-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(118px,1fr));gap:8px}
 .size-btn{
-  appearance:none;border:1.5px solid var(--line);background:var(--panel2);border-radius:15px;cursor:pointer;
-  font:inherit;padding:11px 6px;text-align:center;
+  appearance:none;border:1px solid var(--line-soft);background:var(--panel2);border-radius:14px;cursor:pointer;
+  font:inherit;padding:12px 6px;text-align:center;
   transition:border-color .12s ease,background .12s ease,transform .08s ease;
 }
-.size-btn:hover{border-color:rgba(255,255,255,.22)}
+.size-btn:hover{border-color:rgba(216,192,154,.45)}
 .size-btn:active{transform:scale(.97)}
-.size-btn b{display:block;font-size:14px;color:#eef0f6}
-.size-btn small{display:block;font-size:11.5px;color:var(--muted);margin-top:2px;font-variant-numeric:tabular-nums}
-.size-btn.sel{
-  border:1.5px solid transparent;
-  background:linear-gradient(var(--panel2),var(--panel2)) padding-box, var(--grad) border-box;
-  box-shadow:0 6px 20px rgba(139,92,246,.22);
-}
-.size-btn.sel b{color:#fff}
-.save-row{display:flex;gap:10px;margin-top:20px;flex-wrap:wrap}
+.size-btn b{display:block;font-size:14px;color:var(--text)}
+.size-btn small{display:block;font-size:11.5px;color:var(--faint);margin-top:2px;font-variant-numeric:tabular-nums}
+.size-btn.sel{background:var(--sand);border-color:var(--sand)}
+.size-btn.sel b{color:var(--ink)}
+.size-btn.sel small{color:#6B5B40}
+.save-row{display:flex;gap:10px;margin-top:22px;flex-wrap:wrap}
 .save-row .btn{flex:1;min-width:140px;padding:16px 18px;font-size:16px}
-.status{min-height:22px;margin-top:12px;font-size:13.5px;color:#67e8f9;font-weight:600;text-align:center}
-footer{text-align:center;color:var(--muted);font-size:12.5px;padding:6px 16px 32px;line-height:1.7}
-footer .fname{color:#fff;font-weight:800}
-@media (max-width:880px){
+.status{min-height:22px;margin-top:14px;font-size:13.5px;color:var(--gold);font-weight:600;text-align:center}
+footer{text-align:center;color:var(--faint);font-size:12.5px;padding:8px 16px 38px;line-height:1.8}
+footer .fname{font-family:"Noto Serif KR",serif;color:var(--text);font-weight:700;font-size:14px}
+
+@media (max-width:920px){
+  .hero-inner{grid-template-columns:minmax(0,1fr);padding:46px 18px 52px;gap:40px}
+  .hero-tiles{height:auto;display:flex;flex-wrap:wrap;gap:14px;justify-content:center}
+  .tile{position:static}
+  .tile .scene{width:118px;height:118px}
   .cols{grid-template-columns:minmax(0,1fr)}
   .preview-card{
-    top:0;z-index:6;padding:14px 12px 10px;border-radius:0 0 20px 20px;
-    background:rgba(23,25,34,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
+    top:0;z-index:6;padding:14px 12px 10px;border-radius:0 0 18px 18px;
+    background:rgba(33,26,20,.95);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);
   }
-  .card{padding:17px}
+  .preview-frame{padding:10px}
+  .card{padding:20px 17px}
   .step-head .hint{display:none}
+  .topbar{padding:13px 16px}
 }
 </style>
 </head>
 <body>
-<header>
-  <div class="logo" aria-hidden="true"><svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="logoGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#06b6d4"/><stop offset=".52" stop-color="#8b5cf6"/><stop offset="1" stop-color="#ec4899"/></linearGradient></defs><rect width="64" height="64" rx="15" fill="#171922"/><rect x="9" y="9" width="46" height="46" rx="8" fill="none" stroke="url(#logoGrad)" stroke-width="3"/><circle cx="24" cy="24" r="5" fill="url(#logoGrad)"/><path d="M13 48 L28 32 L38 42 L45 35 L51 48 Z" fill="#e8eaf2"/></svg></div>
-  <div class="kicker">PHOTO COLLAGE STUDIO</div>
-  <h1>추억 한 장</h1>
-  <div class="sub">사진 콜라주 스튜디오</div>
-  <div class="rule"></div>
+<div class="topbar-wrap">
+  <div class="topbar">
+    <div class="brand">
+      <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#26201A"/><rect x="10" y="10" width="44" height="44" rx="6" fill="none" stroke="#D8C09A" stroke-width="2.5"/><circle cx="25" cy="25" r="4.5" fill="#D8C09A"/><path d="M14 47 L28 33 L37 41 L44 35 L50 47 Z" fill="#F4EDE0"/></svg>
+      <div>
+        <div class="bname">추억 한 장</div>
+        <div class="bsub">PHOTO COLLAGE STUDIO</div>
+      </div>
+    </div>
+    <div class="church">살아나는교회</div>
+  </div>
+</div>
+
+<header class="hero">
+  <div class="hero-mark" aria-hidden="true">추억</div>
+  <div class="hero-inner">
+    <div class="hero-copy">
+      <div class="kicker">PHOTO COLLAGE STUDIO</div>
+      <h1>흩어진 순간들을,<br><span class="thin">한 장에</span> 모읍니다</h1>
+      <p class="hero-sub">교회 행사 사진부터 한 해의 기록까지, 최대 500장을 구도 30가지로 모아 제목과 말씀 구절까지 얹어 저장합니다. 사진은 이 기기 안에서만 처리됩니다.</p>
+      <div class="hero-btns">
+        <button type="button" class="btn btn-primary" id="btnHeroPick">사진 고르기 <span aria-hidden="true">→</span></button>
+        <button type="button" class="btn btn-outline" id="btnSample">예시로 먼저 해보기</button>
+      </div>
+      <div class="hero-meta">구도 30가지 · 절기 테마 · 카톡 · 인스타 · A4 인쇄</div>
+    </div>
+    <div class="hero-tiles" aria-hidden="true">
+      <figure class="tile t1"><div class="scene scene-dawn"></div><figcaption>주일 예배</figcaption></figure>
+      <figure class="tile t2"><div class="scene scene-sea"></div><figcaption>수련회</figcaption></figure>
+      <figure class="tile t3"><div class="scene scene-night"></div><figcaption>성탄절</figcaption></figure>
+      <figure class="tile t4"><div class="scene scene-field"></div><figcaption>추수감사</figcaption></figure>
+      <figure class="tile t5"><div class="scene scene-rose"></div><figcaption>한 해의 기록</figcaption></figure>
+    </div>
+  </div>
 </header>
 
 <div class="wrap">
@@ -276,7 +393,9 @@ footer .fname{color:#fff;font-weight:800}
   <div class="cols">
     <!-- 미리보기 -->
     <section class="card preview-card">
-      <canvas id="preview" width="900" height="900"></canvas>
+      <div class="preview-frame">
+        <canvas id="preview" width="900" height="900"></canvas>
+      </div>
       <div class="preview-cap" id="previewCap">미리보기</div>
     </section>
 
@@ -289,6 +408,7 @@ footer .fname{color:#fff;font-weight:800}
         </div>
 
         <div class="group-label">구도 고르기</div>
+        <div class="cat-chips" id="catChips"></div>
         <div class="layout-grid" id="layoutGrid"></div>
 
         <div class="group-label">테마</div>
@@ -371,28 +491,79 @@ footer .fname{color:#fff;font-weight:800}
    미리보기와 내보내기가 같은 함수를 사용합니다.
    ============================================================ */
 /* LAYOUT-BEGIN */
-var LAYOUTS = [
-  { id: "grid",    name: "격자" },
-  { id: "rows",    name: "행 맞춤" },
-  { id: "cols",    name: "열 맞춤" },
-  { id: "hero",    name: "큰 사진" },
-  { id: "mosaic",  name: "모자이크" },
-  { id: "cross",   name: "십자가" },
-  { id: "heart",   name: "하트" },
-  { id: "circle",  name: "원" },
-  { id: "star",    name: "별" },
-  { id: "poster",  name: "포스터" },
-  { id: "film",    name: "필름" },
-  { id: "stripes", name: "세로 줄무늬" },
-  { id: "frame",   name: "액자" }
+var LAYOUT_CATS = [
+  { id: "all",    name: "전체" },
+  { id: "grid",   name: "격자" },
+  { id: "hero",   name: "큰 사진" },
+  { id: "shape",  name: "모양" },
+  { id: "poster", name: "포스터" },
+  { id: "strip",  name: "띠" }
 ];
-var SHAPE_LAYOUTS = { cross: true, heart: true, circle: true, star: true };
+var LAYOUTS = [
+  { id: "grid",          name: "격자",           cat: "grid" },
+  { id: "square",        name: "정사각 격자",    cat: "grid" },
+  { id: "rows",          name: "행 맞춤",        cat: "grid" },
+  { id: "cols",          name: "열 맞춤",        cat: "grid" },
+  { id: "brick",         name: "벽돌",           cat: "grid" },
+  { id: "stairs",        name: "계단",           cat: "grid" },
+  { id: "hero-left",     name: "큰 사진 왼쪽",   cat: "hero" },
+  { id: "hero-top",      name: "큰 사진 위",     cat: "hero" },
+  { id: "hero-center",   name: "큰 사진 가운데", cat: "hero" },
+  { id: "hero-right",    name: "큰 사진 오른쪽", cat: "hero" },
+  { id: "half",          name: "반반",           cat: "hero" },
+  { id: "mosaic",        name: "모자이크",       cat: "hero" },
+  { id: "mosaic-big",    name: "모자이크 큰 타일", cat: "hero" },
+  { id: "cross",         name: "십자가",         cat: "shape" },
+  { id: "heart",         name: "하트",           cat: "shape" },
+  { id: "circle",        name: "원",             cat: "shape" },
+  { id: "star",          name: "별",             cat: "shape" },
+  { id: "diamond",       name: "다이아몬드",     cat: "shape" },
+  { id: "ellipse",       name: "타원",           cat: "shape" },
+  { id: "drop",          name: "물방울",         cat: "shape" },
+  { id: "arch",          name: "아치",           cat: "shape" },
+  { id: "poster-top",    name: "포스터 제목 위", cat: "poster" },
+  { id: "poster-bottom", name: "포스터 제목 아래", cat: "poster" },
+  { id: "exhibit",       name: "전시 액자",      cat: "poster" },
+  { id: "frame-bottom",  name: "액자 아래줄",    cat: "poster" },
+  { id: "frame-side",    name: "액자 옆줄",      cat: "poster" },
+  { id: "film-h",        name: "필름 가로",      cat: "strip" },
+  { id: "film-v",        name: "필름 세로",      cat: "strip" },
+  { id: "stripes-v",     name: "세로 줄무늬",    cat: "strip" },
+  { id: "stripes-h",     name: "가로 줄무늬",    cat: "strip" }
+];
+var SHAPE_LAYOUTS = {
+  cross: true, heart: true, circle: true, star: true,
+  diamond: true, ellipse: true, drop: true, arch: true
+};
+/* 포스터류 제목 띠: 위치와 콘텐츠 영역 기준 높이 비율 */
+var POSTER_BANDS = {
+  "poster-top":    { pos: "top",    frac: 0.155 },
+  "poster-bottom": { pos: "bottom", frac: 0.155 },
+  "exhibit":       { pos: "bottom", frac: 0.15 }
+};
 
 function clampNum(v, lo, hi) { return Math.max(lo, Math.min(hi, v)); }
 function allIndices(n) { var a = []; for (var i = 0; i < n; i++) a.push(i); return a; }
+function fullCell(photo) { return [{ x: 0, y: 0, w: 1, h: 1, photo: photo }]; }
 
-/* 격자: 칸 수와 사진 비율을 함께 고려해 열 수를 고릅니다.
-   마지막 줄은 가로를 꽉 채우도록 칸 너비를 늘립니다. */
+/* 열 수를 정해 격자로 채웁니다. 마지막 줄은 가로를 꽉 채우도록 칸 너비를 늘립니다. */
+function gridCellsCols(ratios, A, x0, y0, w0, h0, indices, cols) {
+  var n = indices.length;
+  if (!n) return [];
+  cols = clampNum(cols, 1, n);
+  var rows = Math.ceil(n / cols);
+  var cells = [], k = 0;
+  for (var r = 0; r < rows; r++) {
+    var cnt = Math.min(cols, n - r * cols);
+    var cw = w0 / cnt, ch = h0 / rows;
+    for (var c = 0; c < cnt; c++) {
+      cells.push({ x: x0 + c * cw, y: y0 + r * ch, w: cw, h: ch, photo: indices[k++] });
+    }
+  }
+  return cells;
+}
+
+/* 격자(자동): 칸 수와 사진 비율을 함께 고려해 열 수를 고릅니다. */
 function gridCells(ratios, A, x0, y0, w0, h0, indices) {
   var n = indices.length;
   if (!n) return [];
@@ -406,14 +577,56 @@ function gridCells(ratios, A, x0, y0, w0, h0, indices) {
     var waste = cols * rows - n;
     var cellA = rectA * rows / cols;
     var score = waste * 2 + Math.abs(Math.log(cellA / avg)) * 10;
-    if (!best || score < best.score) best = { cols: cols, rows: rows, score: score };
+    if (!best || score < best.score) best = { cols: cols, score: score };
   }
-  var cells = [], k = 0;
-  for (var r = 0; r < best.rows; r++) {
-    var cnt = Math.min(best.cols, n - r * best.cols);
-    var cw = w0 / cnt, ch = h0 / best.rows;
+  return gridCellsCols(ratios, A, x0, y0, w0, h0, indices, best.cols);
+}
+
+/* 정사각 격자: 칸이 정사각형에 가깝도록 열 수를 정합니다. */
+function squareCells(ratios, A) {
+  var n = ratios.length;
+  var cols = clampNum(Math.round(Math.sqrt(n * A)), 1, n);
+  return gridCellsCols(ratios, A, 0, 0, 1, 1, allIndices(n), cols);
+}
+
+/* 벽돌: 줄마다 칸 수가 하나씩 달라 세로 이음선이 어긋납니다. */
+function brickCells(ratios, A) {
+  var n = ratios.length;
+  if (n === 1) return fullCell(0);
+  var avg = 0, i;
+  for (i = 0; i < n; i++) avg += ratios[i];
+  avg /= n;
+  var k = clampNum(Math.round(Math.sqrt(n * A / avg)), 1, n);
+  var caps = [], sum = 0, r = 0;
+  while (sum < n) { var cap = k + (r % 2); caps.push(cap); sum += cap; r++; }
+  var rows = caps.length, cells = [], idx = 0;
+  for (r = 0; r < rows; r++) {
+    var cnt = Math.min(caps[r], n - idx);
+    var cw = 1 / cnt, ch = 1 / rows;
     for (var c = 0; c < cnt; c++) {
-      cells.push({ x: x0 + c * cw, y: y0 + r * ch, w: cw, h: ch, photo: indices[k++] });
+      cells.push({ x: c * cw, y: r * ch, w: cw, h: ch, photo: idx++ });
+    }
+  }
+  return cells;
+}
+
+/* 계단: 아래 줄로 갈수록 왼쪽 여백이 커지는 계단 모양입니다. */
+function stairsCells(ratios, A) {
+  var n = ratios.length;
+  if (n === 1) return fullCell(0);
+  var rows = clampNum(Math.round(Math.sqrt(n)), 2, Math.min(n, 14));
+  var base = Math.floor(n / rows), rem = n % rows;
+  var cells = [], idx = 0;
+  for (var r = 0; r < rows; r++) {
+    var cnt = base + (r < rem ? 1 : 0);
+    var indent = 0.42 * (r / rows);
+    var wAvail = 1 - indent, sum = 0, i;
+    for (i = 0; i < cnt; i++) sum += ratios[idx + i];
+    var x = indent;
+    for (i = 0; i < cnt; i++) {
+      var w = wAvail * ratios[idx] / sum;
+      cells.push({ x: x, y: r / rows, w: w, h: 1 / rows, photo: idx });
+      x += w; idx++;
     }
   }
   return cells;
@@ -423,7 +636,7 @@ function gridCells(ratios, A, x0, y0, w0, h0, indices) {
    모든 줄이 가로를 정확히 채웁니다. */
 function justifiedRows(ratios, A) {
   var n = ratios.length;
-  if (n === 1) return [{ x: 0, y: 0, w: 1, h: 1, photo: 0 }];
+  if (n === 1) return fullCell(0);
   function build(ht) {
     var rows = [], i = 0, total = 0;
     while (i < n) {
@@ -462,15 +675,17 @@ function justifiedCols(ratios, A) {
 }
 
 /* 모자이크: 너비가 다른 열들에 사진을 나눠 담고 열마다 높이를 맞춰
-   빈틈없이 채웁니다. 타일 크기가 제각각이라 모자이크 느낌이 납니다. */
-function mosaicCells(ratios, A) {
+   빈틈없이 채웁니다. kFactor가 작을수록 타일이 커집니다. */
+function mosaicCells(ratios, A, kFactor, amp) {
   var n = ratios.length;
-  if (n === 1) return [{ x: 0, y: 0, w: 1, h: 1, photo: 0 }];
-  var k = clampNum(Math.round(Math.sqrt(n * A) * 0.85), 1, Math.min(n, 24));
+  if (n === 1) return fullCell(0);
+  kFactor = kFactor || 0.85;
+  amp = (amp === undefined) ? 0.38 : amp;
+  var k = clampNum(Math.round(Math.sqrt(n * A) * kFactor), 1, Math.min(n, 24));
   if (n >= 2 && k < 2) k = 2;
   var weights = [], wsum = 0, i;
   for (i = 0; i < k; i++) {
-    var w = 1 + 0.38 * Math.sin(i * 2.399963);
+    var w = 1 + amp * Math.sin(i * 2.399963);
     weights.push(w); wsum += w;
   }
   var colW = weights.map(function (w) { return w / wsum * A; }); // 단위 공간 너비(합=A)
@@ -496,47 +711,113 @@ function mosaicCells(ratios, A) {
   return cells;
 }
 
-/* 큰 사진 + 작은 사진 / 액자 */
-function heroCells(ratios, A, heroIndex, isFrame) {
+/* 큰 사진 + 작은 사진들 */
+function heroParts(ratios, heroIndex) {
   var n = ratios.length;
   var hero = clampNum(heroIndex || 0, 0, n - 1);
   var others = allIndices(n).filter(function (i) { return i !== hero; });
-  if (isFrame) {
-    var mx = 0.055, my = 0.045;
-    if (n === 1) return [{ x: mx, y: my, w: 1 - 2 * mx, h: 1 - 2 * my, photo: hero }];
-    var cells = [{ x: mx, y: my, w: 1 - 2 * mx, h: 0.695, photo: hero }];
-    var stripY = 0.775, stripH = 0.18, sum = 0, i;
-    for (i = 0; i < others.length; i++) sum += ratios[others[i]];
-    var x = mx;
-    for (i = 0; i < others.length; i++) {
-      var w = (1 - 2 * mx) * ratios[others[i]] / sum;
-      cells.push({ x: x, y: stripY, w: w, h: stripH, photo: others[i] });
-      x += w;
+  return { hero: hero, others: others };
+}
+function heroSideCells(ratios, A, heroIndex, side) {
+  var n = ratios.length, p = heroParts(ratios, heroIndex);
+  if (n === 1) return fullCell(p.hero);
+  if (side === "top") {
+    var hh = 0.5;
+    return [{ x: 0, y: 0, w: 1, h: hh, photo: p.hero }]
+      .concat(gridCells(ratios, A, 0, hh, 1, 1 - hh, p.others));
+  }
+  var hw = 0.55;
+  if (side === "left") {
+    return [{ x: 0, y: 0, w: hw, h: 1, photo: p.hero }]
+      .concat(gridCells(ratios, A, hw, 0, 1 - hw, 1, p.others));
+  }
+  return [{ x: 1 - hw, y: 0, w: hw, h: 1, photo: p.hero }]
+    .concat(gridCells(ratios, A, 0, 0, 1 - hw, 1, p.others));
+}
+function halfCells(ratios, A, heroIndex) {
+  var n = ratios.length, p = heroParts(ratios, heroIndex);
+  if (n === 1) return fullCell(p.hero);
+  if (A >= 1) {
+    return [{ x: 0, y: 0, w: 0.5, h: 1, photo: p.hero }]
+      .concat(gridCells(ratios, A, 0.5, 0, 0.5, 1, p.others));
+  }
+  return [{ x: 0, y: 0, w: 1, h: 0.5, photo: p.hero }]
+    .concat(gridCells(ratios, A, 0, 0.5, 1, 0.5, p.others));
+}
+function heroCenterCells(ratios, A, heroIndex) {
+  var n = ratios.length, p = heroParts(ratios, heroIndex);
+  if (n === 1) return fullCell(p.hero);
+  var m = p.others.length;
+  var first = p.others.slice(0, Math.ceil(m / 2));
+  var second = p.others.slice(Math.ceil(m / 2));
+  if (A >= 0.9) {
+    var sideW = 0.225;
+    var leftW = first.length ? sideW : 0;
+    var rightW = second.length ? sideW : 0;
+    var cells = [{ x: leftW, y: 0, w: 1 - leftW - rightW, h: 1, photo: p.hero }];
+    if (first.length) cells = cells.concat(gridCells(ratios, A, 0, 0, leftW, 1, first));
+    if (second.length) cells = cells.concat(gridCells(ratios, A, 1 - rightW, 0, rightW, 1, second));
+    return cells;
+  }
+  var sideH = 0.25;
+  var topH = first.length ? sideH : 0;
+  var botH = second.length ? sideH : 0;
+  var cells2 = [{ x: 0, y: topH, w: 1, h: 1 - topH - botH, photo: p.hero }];
+  if (first.length) cells2 = cells2.concat(gridCells(ratios, A, 0, 0, 1, topH, first));
+  if (second.length) cells2 = cells2.concat(gridCells(ratios, A, 0, 1 - botH, 1, botH, second));
+  return cells2;
+}
+
+/* 액자: 대표 사진 크게 + 작은 사진 줄(아래/옆) */
+function frameCells(ratios, A, heroIndex, side) {
+  var n = ratios.length, p = heroParts(ratios, heroIndex);
+  var mx = 0.055, my = 0.045;
+  if (n === 1) return [{ x: mx, y: my, w: 1 - 2 * mx, h: 1 - 2 * my, photo: p.hero }];
+  if (side === "side") {
+    var heroW = 0.64;
+    var stripX = mx + heroW + 0.03;
+    var stripW = 1 - mx - stripX;
+    var cells = [{ x: mx, y: my, w: heroW, h: 1 - 2 * my, photo: p.hero }];
+    var sum = 0, i;
+    for (i = 0; i < p.others.length; i++) sum += 1 / ratios[p.others[i]];
+    var y = my;
+    for (i = 0; i < p.others.length; i++) {
+      var h = (1 - 2 * my) * (1 / ratios[p.others[i]]) / sum;
+      cells.push({ x: stripX, y: y, w: stripW, h: h, photo: p.others[i] });
+      y += h;
     }
     return cells;
   }
-  if (n === 1) return [{ x: 0, y: 0, w: 1, h: 1, photo: hero }];
-  if (A >= 0.9) {
-    var heroW = 0.55;
-    return [{ x: 0, y: 0, w: heroW, h: 1, photo: hero }]
-      .concat(gridCells(ratios, A, heroW, 0, 1 - heroW, 1, others));
+  var cellsB = [{ x: mx, y: my, w: 1 - 2 * mx, h: 0.695, photo: p.hero }];
+  var stripY = 0.775, stripH = 0.18, sumB = 0, j;
+  for (j = 0; j < p.others.length; j++) sumB += ratios[p.others[j]];
+  var x = mx;
+  for (j = 0; j < p.others.length; j++) {
+    var w = (1 - 2 * mx) * ratios[p.others[j]] / sumB;
+    cellsB.push({ x: x, y: stripY, w: w, h: stripH, photo: p.others[j] });
+    x += w;
   }
-  var heroH = 0.5;
-  return [{ x: 0, y: 0, w: 1, h: heroH, photo: hero }]
-    .concat(gridCells(ratios, A, 0, heroH, 1, 1 - heroH, others));
+  return cellsB;
 }
 
-/* 포스터: 넓은 여백 + 위쪽 제목 띠(비워 둠) + 아래 격자 */
-function posterCells(ratios, A) {
-  var mx = 0.07, top = 0.17, bottom = 0.055;
-  return gridCells(ratios, A, mx, top, 1 - 2 * mx, 1 - top - bottom, allIndices(ratios.length));
+/* 포스터·전시 액자: 넓은 여백 + 제목 띠 + 격자 */
+function posterCells(ratios, A, kind) {
+  var all = allIndices(ratios.length);
+  if (kind === "poster-top")    return gridCells(ratios, A, 0.07, 0.17, 0.86, 1 - 0.17 - 0.055, all);
+  if (kind === "poster-bottom") return gridCells(ratios, A, 0.07, 0.055, 0.86, 1 - 0.055 - 0.17, all);
+  return gridCells(ratios, A, 0.105, 0.07, 0.79, 0.76, all); // exhibit
 }
-var POSTER_BAND = 0.155; // 포스터 제목 띠 높이(콘텐츠 영역 기준 비율)
 
-/* 필름: 가로 띠 여러 줄, 띠마다 사진 너비는 비율대로 */
-function filmCells(ratios, A) {
+/* 필름: 띠마다 사진 너비는 비율대로 */
+function filmCells(ratios, A, vertical) {
+  if (vertical) {
+    var inv = ratios.map(function (r) { return 1 / r; });
+    return filmCells(inv, 1 / A, false).map(function (c) {
+      return { x: c.y, y: c.x, w: c.h, h: c.w, photo: c.photo };
+    });
+  }
   var n = ratios.length;
-  if (n === 1) return [{ x: 0, y: 0, w: 1, h: 1, photo: 0 }];
+  if (n === 1) return fullCell(0);
   var strips = clampNum(Math.round(Math.sqrt(n / A)), 1, n);
   var base = Math.floor(n / strips), rem = n % strips;
   var cells = [], idx = 0;
@@ -554,28 +835,36 @@ function filmCells(ratios, A) {
   return cells;
 }
 
-/* 세로 줄무늬: 사진마다 세로 띠 하나 */
-function stripesCells(ratios, A) {
+/* 줄무늬: 사진마다 띠 하나 */
+function stripesCells(ratios, vertical) {
   var n = ratios.length, sum = 0, i;
-  var ws = ratios.map(function (r) { return clampNum(r, 0.45, 2.2); });
+  var ws = ratios.map(function (r) {
+    return clampNum(vertical ? r : 1 / r, 0.45, 2.2);
+  });
   for (i = 0; i < n; i++) sum += ws[i];
-  var cells = [], x = 0;
+  var cells = [], pos = 0;
   for (i = 0; i < n; i++) {
     var w = ws[i] / sum;
-    cells.push({ x: x, y: 0, w: w, h: 1, photo: i });
-    x += w;
+    cells.push(vertical
+      ? { x: pos, y: 0, w: w, h: 1, photo: i }
+      : { x: 0, y: pos, w: 1, h: w, photo: i });
+    pos += w;
   }
   return cells;
 }
 
-/* 모양 구도(십자가·하트·원·별): 격자 셀 마스크 방식.
+/* 모양 구도: 격자 셀 마스크 방식.
    사진 수에 맞춰 격자 해상도를 정해 셀 수 ≈ 사진 수로 맞추고,
    사진이 모자라면 순환해서 채웁니다. */
 var SHAPE_DEFS = {
-  cross:  { aspect: 0.78, minC: 7 },
-  heart:  { aspect: 1.02, minC: 9 },
-  circle: { aspect: 1.0,  minC: 7 },
-  star:   { aspect: 1.02, minC: 9 }
+  cross:   { aspect: 0.78, minC: 7 },
+  heart:   { aspect: 1.02, minC: 9 },
+  circle:  { aspect: 1.0,  minC: 7 },
+  star:    { aspect: 1.02, minC: 9 },
+  diamond: { aspect: 1.0,  minC: 7 },
+  ellipse: { aspect: 1.35, minC: 9 },
+  drop:    { aspect: 0.82, minC: 7 },
+  arch:    { aspect: 0.72, minC: 7 }
 };
 var STAR_POINTS = (function () {
   var pts = [];
@@ -595,6 +884,30 @@ function shapeTest(id, u, v) {
     var x = u * 1.18, y = -v * 1.22 + 0.08;
     var t = x * x + y * y - 1;
     return t * t * t - x * x * y * y * y <= 0;
+  }
+  if (id === "diamond") return Math.abs(u) + Math.abs(v) <= 0.98;
+  if (id === "ellipse") {
+    var eu = u / 0.98, ev = v / 0.72;
+    return eu * eu + ev * ev <= 1;
+  }
+  if (id === "drop") {
+    if (v < -0.98 || v > 0.98) return false;
+    var cy = 0.18, R = 0.8, hw;
+    if (v >= cy) {
+      var d = v - cy;
+      hw = Math.sqrt(Math.max(0, R * R - d * d));
+    } else {
+      var tt = (cy - v) / (cy + 0.98);
+      hw = R * Math.pow(Math.max(0, 1 - tt * tt), 0.7);
+    }
+    return Math.abs(u) <= hw;
+  }
+  if (id === "arch") {
+    var halfW = 0.7, springY = -0.3;
+    if (v > 0.98) return false;
+    if (v >= springY) return Math.abs(u) <= halfW;
+    var dx = u, dy = v - springY;
+    return dx * dx + dy * dy <= halfW * halfW;
   }
   if (id === "star") {
     var inside = false;
@@ -659,17 +972,32 @@ function computeLayout(id, ratios, aspect, opts) {
   var n = ratios.length;
   if (!n) return [];
   var A = Math.max(0.05, aspect || 1);
+  var hero = opts.heroIndex || 0;
   switch (id) {
-    case "grid":    return gridCells(ratios, A, 0, 0, 1, 1, allIndices(n));
-    case "rows":    return justifiedRows(ratios, A);
-    case "cols":    return justifiedCols(ratios, A);
-    case "hero":    return heroCells(ratios, A, opts.heroIndex || 0, false);
-    case "frame":   return heroCells(ratios, A, opts.heroIndex || 0, true);
-    case "mosaic":  return mosaicCells(ratios, A);
-    case "poster":  return posterCells(ratios, A);
-    case "film":    return filmCells(ratios, A);
-    case "stripes": return stripesCells(ratios, A);
+    case "grid":          return gridCells(ratios, A, 0, 0, 1, 1, allIndices(n));
+    case "square":        return squareCells(ratios, A);
+    case "rows":          return justifiedRows(ratios, A);
+    case "cols":          return justifiedCols(ratios, A);
+    case "brick":         return brickCells(ratios, A);
+    case "stairs":        return stairsCells(ratios, A);
+    case "hero-left":     return heroSideCells(ratios, A, hero, "left");
+    case "hero-top":      return heroSideCells(ratios, A, hero, "top");
+    case "hero-center":   return heroCenterCells(ratios, A, hero);
+    case "hero-right":    return heroSideCells(ratios, A, hero, "right");
+    case "half":          return halfCells(ratios, A, hero);
+    case "mosaic":        return mosaicCells(ratios, A, 0.85, 0.38);
+    case "mosaic-big":    return mosaicCells(ratios, A, 0.5, 0.55);
+    case "poster-top":    return posterCells(ratios, A, "poster-top");
+    case "poster-bottom": return posterCells(ratios, A, "poster-bottom");
+    case "exhibit":       return posterCells(ratios, A, "exhibit");
+    case "frame-bottom":  return frameCells(ratios, A, hero, "bottom");
+    case "frame-side":    return frameCells(ratios, A, hero, "side");
+    case "film-h":        return filmCells(ratios, A, false);
+    case "film-v":        return filmCells(ratios, A, true);
+    case "stripes-v":     return stripesCells(ratios, true);
+    case "stripes-h":     return stripesCells(ratios, false);
     case "cross": case "heart": case "circle": case "star":
+    case "diamond": case "ellipse": case "drop": case "arch":
       return shapeCells(id, n, A);
     default:
       return gridCells(ratios, A, 0, 0, 1, 1, allIndices(n));
@@ -678,10 +1006,10 @@ function computeLayout(id, ratios, aspect, opts) {
 /* LAYOUT-END */
 
 /* ============================================================
-   테마
+   테마 · 저장 크기
    ============================================================ */
 var THEMES = [
-  { id: "ivory",     name: "기본 아이보리", bg: ["#f8f3e8", "#efe4cd"], text: "#14342a", sub: "#7a6a45", accent: "#b8912f", dark: false, deco: "none" },
+  { id: "ivory",     name: "기본 아이보리", bg: ["#F6F0E0", "#EDE2CB"], text: "#2E2418", sub: "#7A6A4E", accent: "#A8823F", dark: false, deco: "none" },
   { id: "green",     name: "딥그린",       bg: ["#17402f", "#0c241c"], text: "#f4edd8", sub: "#cbbd8f", accent: "#d4af5a", dark: true,  deco: "none" },
   { id: "christmas", name: "성탄절",       bg: ["#10382a", "#071f16"], text: "#f7f0da", sub: "#d8c690", accent: "#d4af5a", dark: true,  deco: "snow" },
   { id: "advent",    name: "대림절",       bg: ["#2e2148", "#170f2b"], text: "#f2e9d8", sub: "#c9b48a", accent: "#e0b45c", dark: true,  deco: "candle" },
@@ -690,13 +1018,16 @@ var THEMES = [
   { id: "black",     name: "검정",         bg: ["#1c1c1c", "#050505"], text: "#f2ead6", sub: "#b8ab8a", accent: "#d4af5a", dark: true,  deco: "none" }
 ];
 var SIZES = [
-  { id: "sq",    name: "정사각",       desc: "카톡·인스타", w: 1080, h: 1080 },
-  { id: "ig",    name: "인스타 세로",  desc: "4:5",         w: 1080, h: 1350 },
-  { id: "story", name: "스토리",       desc: "9:16",        w: 1080, h: 1920 },
-  { id: "wide",  name: "가로",         desc: "16:9",        w: 1920, h: 1080 },
-  { id: "a4p",   name: "A4 세로",      desc: "인쇄용",      w: 2480, h: 3508 },
-  { id: "a4l",   name: "A4 가로",      desc: "인쇄용",      w: 3508, h: 2480 },
-  { id: "hq",    name: "고화질 정사각", desc: "3600px",     w: 3600, h: 3600 }
+  { id: "sq",    name: "정사각",        desc: "카톡·인스타", w: 1080, h: 1080 },
+  { id: "ig",    name: "인스타 세로",   desc: "4:5",         w: 1080, h: 1350 },
+  { id: "story", name: "스토리",        desc: "9:16",        w: 1080, h: 1920 },
+  { id: "wide",  name: "가로",          desc: "16:9",        w: 1920, h: 1080 },
+  { id: "r43",   name: "4:3",           desc: "가로 사진",   w: 1600, h: 1200 },
+  { id: "print", name: "인화",          desc: "6×4인치",     w: 1800, h: 1200 },
+  { id: "a4p",   name: "A4 세로",       desc: "인쇄용",      w: 2480, h: 3508 },
+  { id: "a4l",   name: "A4 가로",       desc: "인쇄용",      w: 3508, h: 2480 },
+  { id: "hq",    name: "고화질 정사각", desc: "3600px",      w: 3600, h: 3600 },
+  { id: "hqx",   name: "고화질 확대",   desc: "4800px",      w: 4800, h: 4800 }
 ];
 var MAX_PHOTOS = 500;
 var MAX_EDGE = 1000; // 불러올 때 긴 쪽 축소 기준(px)
@@ -704,6 +1035,7 @@ var MAX_EDGE = 1000; // 불러올 때 긴 쪽 축소 기준(px)
 var state = {
   photos: [],          // {canvas, w, h, ratio}
   layout: "rows",
+  layoutCat: "all",
   theme: "ivory",
   gap: 10,             // 1080px 너비 기준 간격
   radius: 10,          // 1080px 너비 기준 모서리 둥글기
@@ -845,7 +1177,7 @@ function drawTextBlock(ctx, W, bandY, bandH, theme) {
       ctx.fillStyle = theme.text;
       try { ctx.letterSpacing = "0px"; } catch (e) {}
     } else if (kind === "church") {
-      ctx.font = "600 " + px + "px Pretendard, \"Noto Sans KR\", sans-serif";
+      ctx.font = "600 " + px + "px Pretendard, sans-serif";
       ctx.fillStyle = theme.accent;
       try { ctx.letterSpacing = (px * 0.32) + "px"; } catch (e) {}
     } else {
@@ -866,6 +1198,16 @@ function drawTextBlock(ctx, W, bandY, bandH, theme) {
   try { ctx.letterSpacing = "0px"; } catch (e) {}
 }
 
+function drawFrameBorder(ctx, W, H, theme) {
+  var base = Math.min(W, H);
+  var inset = base * 0.016;
+  ctx.strokeStyle = theme.accent;
+  ctx.globalAlpha = theme.dark ? 0.7 : 0.45;
+  ctx.lineWidth = Math.max(1.2, base * 0.002);
+  ctx.strokeRect(inset, inset, W - inset * 2, H - inset * 2);
+  ctx.globalAlpha = 1;
+}
+
 function render(ctx, W, H) {
   var theme = themeById(state.theme);
   var grad = ctx.createLinearGradient(0, 0, W * 0.35, H);
@@ -876,11 +1218,11 @@ function render(ctx, W, H) {
 
   var base = Math.min(W, H);
   var pad = base * 0.032;
-  var isPoster = state.layout === "poster";
+  var posterBand = POSTER_BANDS[state.layout] || null;
   var bandH = 0, bandY = 0;
   var cx = pad, cy = pad, cw = W - pad * 2, ch = H - pad * 2;
 
-  if (!isPoster && state.textPos !== "none") {
+  if (!posterBand && state.textPos !== "none") {
     bandH = measureBandH(W, H);
     if (bandH > 0) {
       if (state.textPos === "top") { bandY = pad * 0.4; cy = bandY + bandH; ch = H - cy - pad; }
@@ -890,14 +1232,14 @@ function render(ctx, W, H) {
 
   if (!state.photos.length) {
     ctx.textAlign = "center"; ctx.textBaseline = "middle";
-    ctx.font = "700 " + (base * 0.052) + "px \"Noto Serif KR\", serif";
+    ctx.font = "500 " + (base * 0.056) + "px \"Noto Serif KR\", serif";
     ctx.fillStyle = theme.text;
-    ctx.fillText("사진을 골라 주세요", W / 2, H / 2 - base * 0.035);
-    ctx.font = "500 " + (base * 0.028) + "px Pretendard, \"Noto Sans KR\", sans-serif";
+    ctx.fillText("사진을 골라 주세요", W / 2, H / 2 - base * 0.038);
+    ctx.font = "400 " + (base * 0.027) + "px Pretendard, sans-serif";
     ctx.fillStyle = theme.sub;
-    ctx.fillText("최대 500장까지 한 장에 담을 수 있어요", W / 2, H / 2 + base * 0.035);
+    ctx.fillText("최대 500장까지 한 장에 담을 수 있어요", W / 2, H / 2 + base * 0.032);
     drawDeco(ctx, W, H, theme);
-    drawGoldBorder(ctx, W, H, theme);
+    drawFrameBorder(ctx, W, H, theme);
     return;
   }
 
@@ -920,14 +1262,14 @@ function render(ctx, W, H) {
     ctx.restore();
     ctx.save();
     roundRectPath(ctx, x, y, w, h, radPx);
-    ctx.strokeStyle = theme.dark ? "rgba(255,248,230,0.14)" : "rgba(20,52,42,0.10)";
+    ctx.strokeStyle = theme.dark ? "rgba(244,237,224,0.15)" : "rgba(60,45,25,0.12)";
     ctx.lineWidth = Math.max(1, base * 0.0012);
     ctx.stroke();
     ctx.restore();
   }
 
   /* 액자 구도: 대표 사진에 금색 이중 테두리 */
-  if (state.layout === "frame" && cells.length) {
+  if ((state.layout === "frame-bottom" || state.layout === "frame-side") && cells.length) {
     var hc = cells[0];
     var hx = cx + hc.x * cw + gapPx / 2, hy = cy + hc.y * ch + gapPx / 2;
     var hw = hc.w * cw - gapPx, hh = hc.h * ch - gapPx;
@@ -943,23 +1285,15 @@ function render(ctx, W, H) {
 
   drawDeco(ctx, W, H, theme);
 
-  if (isPoster) {
-    drawTextBlock(ctx, W, cy, ch * POSTER_BAND, theme);
+  if (posterBand) {
+    var pBandH = ch * posterBand.frac;
+    var pBandY = posterBand.pos === "top" ? cy : cy + ch - pBandH;
+    drawTextBlock(ctx, W, pBandY, pBandH, theme);
   } else if (bandH > 0) {
     drawTextBlock(ctx, W, bandY, bandH, theme);
   }
 
-  drawGoldBorder(ctx, W, H, theme);
-}
-
-function drawGoldBorder(ctx, W, H, theme) {
-  var base = Math.min(W, H);
-  var inset = base * 0.016;
-  ctx.strokeStyle = theme.accent;
-  ctx.globalAlpha = theme.dark ? 0.75 : 0.5;
-  ctx.lineWidth = Math.max(1.2, base * 0.002);
-  ctx.strokeRect(inset, inset, W - inset * 2, H - inset * 2);
-  ctx.globalAlpha = 1;
+  drawFrameBorder(ctx, W, H, theme);
 }
 
 /* ============================================================
@@ -980,9 +1314,9 @@ function redraw() {
 function drawPreview() {
   var size = sizeById(state.sizeId);
   var aspect = size.w / size.h;
-  var card = previewCanvas.parentElement;
-  var availW = Math.max(240, card.clientWidth - 40);
-  var maxH = window.innerWidth <= 880 ? window.innerHeight * 0.46 : window.innerHeight * 0.76;
+  var frame = previewCanvas.parentElement;
+  var availW = Math.max(220, frame.clientWidth - 32);
+  var maxH = window.innerWidth <= 920 ? window.innerHeight * 0.46 : window.innerHeight * 0.78;
   var dispW = Math.min(availW, maxH * aspect);
   var dispH = dispW / aspect;
   var dpr = Math.min(window.devicePixelRatio || 1, 2);
@@ -1002,7 +1336,7 @@ function ensureFonts() {
     document.fonts.load("700 40px \"Noto Serif KR\""),
     document.fonts.load("500 40px \"Noto Serif KR\""),
     document.fonts.load("600 40px Pretendard"),
-    document.fonts.load("500 40px Pretendard")
+    document.fonts.load("400 40px Pretendard")
   ]).catch(function () {});
 }
 
@@ -1073,7 +1407,7 @@ function refreshPhotoUI() {
   var n = state.photos.length;
   document.getElementById("photoBar").hidden = n === 0;
   document.getElementById("thumbNote").hidden = n === 0;
-  document.getElementById("photoCount").textContent = "사진 " + n + "장";
+  document.getElementById("photoCount").innerHTML = "사진 <b>" + n + "</b>장";
   var box = document.getElementById("thumbs");
   box.innerHTML = "";
   state.photos.forEach(function (photo, i) {
@@ -1106,6 +1440,147 @@ function refreshPhotoUI() {
     });
     box.appendChild(div);
   });
+}
+
+/* ============================================================
+   예시 사진 (절차적으로 그린 풍경 24장)
+   ============================================================ */
+var SAMPLE_PALETTES = [
+  { sky: ["#F7C873", "#E88CA0", "#7E5A8C"], sun: "#FFF3C4", sunY: 0.60, hills: ["#8C5A6B", "#5E3D52", "#38263A"], ground: "#2E2033", night: false, sea: false },
+  { sky: ["#CFE6E4", "#8FC3C9", "#4E8296"], sun: "#FFF8DC", sunY: 0.30, hills: ["#5E8A94", "#3E6472", "#2A4754"], ground: "#22404E", night: false, sea: true },
+  { sky: ["#F9E2AE", "#F0BE78", "#D98E4A"], sun: "#FFF6D0", sunY: 0.34, hills: ["#B98A4E", "#8A6234", "#5E4020"], ground: "#4A3218", night: false, sea: false },
+  { sky: ["#4A3A6E", "#7E4A72", "#C46A6E"], sun: "#FFD9A8", sunY: 0.66, hills: ["#4E3454", "#36243E", "#211628"], ground: "#1A1020", night: false, sea: false },
+  { sky: ["#1E2440", "#2E2A4A", "#4A3A5E"], sun: "#F4EDE0", sunY: 0.26, hills: ["#2A2438", "#1E1A2C", "#120E1A"], ground: "#0E0A14", night: true,  sea: false },
+  { sky: ["#F6CFC0", "#EFA8A0", "#C97A86"], sun: "#FFE8D2", sunY: 0.44, hills: ["#9A6470", "#6E4252", "#482A38"], ground: "#38202C", night: false, sea: false },
+  { sky: ["#D8ECD8", "#A8CCA8", "#6E9A72"], sun: "#FFFBE8", sunY: 0.28, hills: ["#6E9470", "#4A6E4E", "#2E4A34"], ground: "#223A28", night: false, sea: false },
+  { sky: ["#F2D8B8", "#E0A878", "#B87850"], sun: "#FFF0C8", sunY: 0.52, hills: ["#96684A", "#6E4832", "#4A2E20"], ground: "#38241A", night: false, sea: true }
+];
+function makeSamplePhoto(i) {
+  var rng = mulberry32(20261213 + i * 131);
+  var sizes = [[840, 620], [620, 840], [800, 800], [900, 600], [700, 900], [860, 640]];
+  var s = sizes[i % sizes.length], W = s[0], H = s[1];
+  var pal = SAMPLE_PALETTES[i % SAMPLE_PALETTES.length];
+  var c = document.createElement("canvas");
+  c.width = W; c.height = H;
+  var ctx = c.getContext("2d");
+
+  var sky = ctx.createLinearGradient(0, 0, 0, H);
+  sky.addColorStop(0, pal.sky[0]);
+  sky.addColorStop(0.55, pal.sky[1]);
+  sky.addColorStop(1, pal.sky[2]);
+  ctx.fillStyle = sky;
+  ctx.fillRect(0, 0, W, H);
+
+  if (pal.night) {
+    for (var st = 0; st < 130; st++) {
+      ctx.beginPath();
+      ctx.arc(rng() * W, rng() * H * 0.62, 0.8 + rng() * 1.7, 0, Math.PI * 2);
+      ctx.fillStyle = "rgba(244,237,224," + (0.3 + rng() * 0.65) + ")";
+      ctx.fill();
+    }
+  }
+
+  /* 해·달과 빛 번짐 */
+  var sunX = W * (0.24 + rng() * 0.52);
+  var sunY = H * pal.sunY;
+  var sunR = Math.min(W, H) * (0.075 + rng() * 0.03);
+  var glow = ctx.createRadialGradient(sunX, sunY, 0, sunX, sunY, sunR * 4.2);
+  glow.addColorStop(0, "rgba(255,240,200,0.55)");
+  glow.addColorStop(1, "rgba(255,240,200,0)");
+  ctx.fillStyle = glow;
+  ctx.fillRect(0, 0, W, H);
+  ctx.beginPath(); ctx.arc(sunX, sunY, sunR, 0, Math.PI * 2);
+  ctx.fillStyle = pal.sun; ctx.fill();
+
+  /* 구름 */
+  if (!pal.night) {
+    for (var cl = 0; cl < 5; cl++) {
+      var cxp = rng() * W, cyp = H * (0.10 + rng() * 0.30);
+      var cw = W * (0.16 + rng() * 0.20), chh = cw * 0.20;
+      ctx.fillStyle = "rgba(255,250,240," + (0.16 + rng() * 0.20) + ")";
+      for (var pu = 0; pu < 4; pu++) {
+        ctx.beginPath();
+        ctx.ellipse(cxp + (pu - 1.5) * cw * 0.22, cyp + (rng() - 0.5) * chh * 0.5,
+          cw * (0.20 + rng() * 0.10), chh * (0.55 + rng() * 0.4), 0, 0, Math.PI * 2);
+        ctx.fill();
+      }
+    }
+  }
+
+  /* 산 능선 3겹 */
+  var baseYs = [0.56, 0.69, 0.82];
+  for (var layer = 0; layer < 3; layer++) {
+    var baseY = H * baseYs[layer];
+    var amp = H * (0.10 - layer * 0.018);
+    var peaks = 5 + Math.floor(rng() * 4);
+    ctx.beginPath();
+    ctx.moveTo(-4, H + 4);
+    ctx.lineTo(-4, baseY);
+    for (var pk = 0; pk <= peaks; pk++) {
+      var px = (pk / peaks) * (W + 8) - 4;
+      var py = baseY - amp * (0.35 + rng() * 0.85);
+      var midX = px - (W / peaks) * 0.5;
+      var midY = baseY - amp * (0.05 + rng() * 0.3);
+      if (pk > 0) ctx.quadraticCurveTo(midX, midY, px, py);
+      else ctx.lineTo(px, py);
+    }
+    ctx.lineTo(W + 4, H + 4);
+    ctx.closePath();
+    ctx.fillStyle = pal.hills[layer];
+    ctx.fill();
+  }
+
+  /* 앞쪽 땅·바다 */
+  var groundY = H * 0.90;
+  var gg = ctx.createLinearGradient(0, groundY, 0, H);
+  gg.addColorStop(0, pal.ground);
+  gg.addColorStop(1, pal.hills[2]);
+  ctx.fillStyle = gg;
+  ctx.fillRect(0, groundY, W, H - groundY);
+  if (pal.sea) {
+    for (var ln = 0; ln < 26; ln++) {
+      var ly = groundY + rng() * (H - groundY);
+      var lw = W * (0.04 + rng() * 0.16);
+      var lx = sunX - lw / 2 + (rng() - 0.5) * W * 0.3;
+      ctx.fillStyle = "rgba(255,244,210," + (0.12 + rng() * 0.3) + ")";
+      ctx.fillRect(lx, ly, lw, Math.max(1.5, H * 0.004));
+    }
+  }
+
+  /* 새 몇 마리 */
+  if (!pal.night && rng() < 0.75) {
+    ctx.strokeStyle = "rgba(40,30,24,0.55)";
+    ctx.lineWidth = Math.max(1.6, W * 0.003);
+    ctx.lineCap = "round";
+    var birds = 3 + Math.floor(rng() * 4);
+    for (var b = 0; b < birds; b++) {
+      var bx = W * (0.15 + rng() * 0.7), by = H * (0.14 + rng() * 0.22);
+      var bs = W * (0.012 + rng() * 0.010);
+      ctx.beginPath();
+      ctx.moveTo(bx - bs, by);
+      ctx.quadraticCurveTo(bx - bs * 0.4, by - bs * 0.7, bx, by);
+      ctx.quadraticCurveTo(bx + bs * 0.4, by - bs * 0.7, bx + bs, by);
+      ctx.stroke();
+    }
+  }
+
+  return { canvas: c, w: W, h: H, ratio: W / H };
+}
+
+function loadSamples() {
+  var room = MAX_PHOTOS - state.photos.length;
+  if (room <= 0) { setStatus("사진은 최대 " + MAX_PHOTOS + "장까지 담을 수 있습니다."); return; }
+  var count = Math.min(24, room);
+  var start = state.photos.length;
+  for (var i = 0; i < count; i++) state.photos.push(makeSamplePhoto(start + i));
+  if (!state.title.trim()) {
+    state.title = "예시로 만든 한 장";
+    document.getElementById("titleInput").value = state.title;
+  }
+  refreshPhotoUI();
+  redraw();
+  setStatus("예시 사진 " + count + "장을 넣었습니다. 구도와 테마를 눌러 보세요.");
+  document.getElementById("step2").scrollIntoView({ behavior: "smooth", block: "start" });
 }
 
 /* ============================================================
@@ -1166,6 +1641,30 @@ function shareImage() {
 /* ============================================================
    UI 구성과 이벤트
    ============================================================ */
+function buildCatChips() {
+  var box = document.getElementById("catChips");
+  LAYOUT_CATS.forEach(function (cat) {
+    var btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "cat-chip" + (cat.id === state.layoutCat ? " sel" : "");
+    btn.dataset.cat = cat.id;
+    btn.textContent = cat.name;
+    btn.addEventListener("click", function () {
+      state.layoutCat = cat.id;
+      box.querySelectorAll(".cat-chip").forEach(function (b) {
+        b.classList.toggle("sel", b.dataset.cat === cat.id);
+      });
+      document.querySelectorAll("#layoutGrid .layout-btn").forEach(function (b) {
+        b.classList.toggle("hide", cat.id !== "all" && b.dataset.cat !== cat.id);
+      });
+    });
+    box.appendChild(btn);
+  });
+}
+
+function isHeroLayout(id) {
+  return id.indexOf("hero") === 0 || id === "half" || id.indexOf("frame") === 0;
+}
 function buildLayoutButtons() {
   var grid = document.getElementById("layoutGrid");
   var sampleRatios = [];
@@ -1177,6 +1676,7 @@ function buildLayoutButtons() {
     btn.type = "button";
     btn.className = "layout-btn" + (layout.id === state.layout ? " sel" : "");
     btn.dataset.layout = layout.id;
+    btn.dataset.cat = layout.cat;
     var c = document.createElement("canvas");
     c.width = 112; c.height = 80;
     var ctx = c.getContext("2d");
@@ -1186,8 +1686,7 @@ function buildLayoutButtons() {
       var x = cell.x * 112 + 1, y = cell.y * 80 + 1;
       var w = cell.w * 112 - 2, h = cell.h * 80 - 2;
       if (w <= 0 || h <= 0) return;
-      ctx.fillStyle = (idx === 0 && (layout.id === "hero" || layout.id === "frame"))
-        ? "#ec4899" : "#3a4060";
+      ctx.fillStyle = (idx === 0 && isHeroLayout(layout.id)) ? "#C9A86A" : "#8A7557";
       roundRectPath(ctx, x, y, w, h, 2.5);
       ctx.fill();
     });
@@ -1265,7 +1764,15 @@ function bindSeg(id, attr, apply) {
   });
 }
 
+function paintRange(el) {
+  var min = parseFloat(el.min), max = parseFloat(el.max), v = parseFloat(el.value);
+  var pct = ((v - min) / (max - min) * 100).toFixed(1);
+  el.style.background =
+    "linear-gradient(90deg,#D8C09A " + pct + "%,rgba(216,192,154,.18) " + pct + "%)";
+}
+
 function init() {
+  buildCatChips();
   buildLayoutButtons();
   buildThemeButtons();
   buildSizeButtons();
@@ -1274,6 +1781,11 @@ function init() {
   var folderInput = document.getElementById("folderInput");
   document.getElementById("btnPick").addEventListener("click", function () { fileInput.click(); });
   document.getElementById("btnFolder").addEventListener("click", function () { folderInput.click(); });
+  document.getElementById("btnHeroPick").addEventListener("click", function () {
+    document.getElementById("step1").scrollIntoView({ behavior: "smooth", block: "start" });
+    fileInput.click();
+  });
+  document.getElementById("btnSample").addEventListener("click", loadSamples);
   fileInput.addEventListener("change", function () { addFiles(fileInput.files); fileInput.value = ""; });
   folderInput.addEventListener("change", function () { addFiles(folderInput.files); folderInput.value = ""; });
 
@@ -1308,20 +1820,26 @@ function init() {
   gapRange.addEventListener("input", function () {
     state.gap = parseInt(gapRange.value, 10);
     document.getElementById("gapVal").textContent = gapRange.value;
+    paintRange(gapRange);
     redraw();
   });
   var radiusRange = document.getElementById("radiusRange");
   radiusRange.addEventListener("input", function () {
     state.radius = parseInt(radiusRange.value, 10);
     document.getElementById("radiusVal").textContent = radiusRange.value;
+    paintRange(radiusRange);
     redraw();
   });
   var fontRange = document.getElementById("fontRange");
   fontRange.addEventListener("input", function () {
     state.fontScale = parseInt(fontRange.value, 10) / 100;
     document.getElementById("fontVal").textContent = fontRange.value + "%";
+    paintRange(fontRange);
     redraw();
   });
+  paintRange(gapRange);
+  paintRange(radiusRange);
+  paintRange(fontRange);
 
   [["titleInput", "title"], ["churchInput", "church"], ["verseInput", "verse"]].forEach(function (pair) {
     var el = document.getElementById(pair[0]);
