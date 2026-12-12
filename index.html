@@ -1072,11 +1072,11 @@ function computeLayout(id, ratios, aspect, opts) {
    테마 · 저장 크기
    ============================================================ */
 var THEMES = [
-  { id: "ivory",     name: "기본 아이보리", bg: ["#F6F0E0", "#EDE2CB"], text: "#2E2418", sub: "#7A6A4E", accent: "#A8823F", dark: false, deco: "none" },
+  { id: "ivory",     name: "기본 아이보리", bg: ["#F6F0E0", "#EDE2CB"], text: "#2E2418", sub: "#6b5a3e", accent: "#7d5f27", dark: false, deco: "none" },
   { id: "green",     name: "딥그린",       bg: ["#17402f", "#0c241c"], text: "#f4edd8", sub: "#cbbd8f", accent: "#d4af5a", dark: true,  deco: "none" },
   { id: "christmas", name: "성탄절",       bg: ["#10382a", "#071f16"], text: "#f7f0da", sub: "#d8c690", accent: "#d4af5a", dark: true,  deco: "snow" },
   { id: "advent",    name: "대림절",       bg: ["#2e2148", "#170f2b"], text: "#f2e9d8", sub: "#c9b48a", accent: "#e0b45c", dark: true,  deco: "candle" },
-  { id: "easter",    name: "부활절",       bg: ["#fbeadd", "#f4cdd6"], text: "#4c2f3d", sub: "#96687a", accent: "#b8912f", dark: false, deco: "dawn" },
+  { id: "easter",    name: "부활절",       bg: ["#fbeadd", "#f4cdd6"], text: "#4c2f3d", sub: "#7c4f61", accent: "#755a12", dark: false, deco: "dawn" },
   { id: "navy",      name: "네이비",       bg: ["#1a2a4a", "#0c1526"], text: "#eef0e6", sub: "#b9c2d4", accent: "#d4af5a", dark: true,  deco: "stars" },
   { id: "black",     name: "검정",         bg: ["#1c1c1c", "#050505"], text: "#f2ead6", sub: "#b8ab8a", accent: "#d4af5a", dark: true,  deco: "none" }
 ];
@@ -1223,7 +1223,7 @@ function measureBandH(W, H) {
   for (var i = 0; i < lines.length; i++) sum += linePx(lines[i].kind, base) * 1.42;
   return Math.min(sum, H * 0.36);
 }
-function drawTextBlock(ctx, W, bandY, bandH, theme) {
+function drawTextBlock(ctx, W, H, bandY, bandH, theme) {
   var lines = textLines();
   if (!lines.length || bandH <= 0) return;
   var base = Math.min(W, H);
@@ -1351,9 +1351,9 @@ function render(ctx, W, H) {
   if (posterBand) {
     var pBandH = ch * posterBand.frac;
     var pBandY = posterBand.pos === "top" ? cy : cy + ch - pBandH;
-    drawTextBlock(ctx, W, pBandY, pBandH, theme);
+    drawTextBlock(ctx, W, H, pBandY, pBandH, theme);
   } else if (bandH > 0) {
-    drawTextBlock(ctx, W, bandY, bandH, theme);
+    drawTextBlock(ctx, W, H, bandY, bandH, theme);
   }
 
   drawFrameBorder(ctx, W, H, theme);
